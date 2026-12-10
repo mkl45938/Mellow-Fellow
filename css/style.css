@@ -50,3 +50,12 @@ th {
 tbody tr:nth-child(even) {
   background-color: #f4ede4;
 }
+caption{ 
+  font-size: 20px;
+  font-weight: bold; 
+   color: #ffffff;
+  padding: 30px;
+}
+
+
+}
